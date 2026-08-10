@@ -1,0 +1,66 @@
+# ============================================================
+# GEO-optimized robots.txt template
+# Deploy to: https://CHANGE_TO_YOUR_DOMAIN/robots.txt
+# ============================================================
+
+# Tier 1: AI Answer Engines (ChatGPT, Perplexity, Claude, Gemini)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Tier 2: Major Platform AI Crawlers
+User-agent: Bytespider
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Tier 3: Country-Specific AI Crawlers
+User-agent: DeepSeekBot
+Allow: /
+
+# Tier 4: Traditional Search (powers AI RAG pipelines)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# General rules: allow everything, prevent known crawler traps
+User-agent: *
+Allow: /
+
+# Uncomment if you use Cloudflare email protection:
+# Disallow: /cdn-cgi/l/email-protection
+
+# Uncomment to prevent indexing of client-side search variants:
+# Disallow: /*?q=*
+# Disallow: /*?src=*
+
+Sitemap: https://CHANGE_TO_YOUR_DOMAIN/sitemap-index.xml
